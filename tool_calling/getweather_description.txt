@@ -1,0 +1,6 @@
+This tool provides real-time weather information of a location by 
+providing the zipcode of that given location.
+This tool requires zipcode as a mandatory argument however user's can 
+often provide location names instead of zipcodes. 
+If a location is received, the zipcode of that location should be used for the 
+tool to work properly.
